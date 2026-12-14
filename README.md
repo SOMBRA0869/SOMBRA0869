@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linktr.ee/sombra0869"><img src="https://img.shields.io/badge/Linktree-0d1117?style=for-the-badge&logo=linktree&logoColor=39ff88" alt="Linktree"/></a>
+  <a href="https://sombra0869.github.io/"><img src="https://img.shields.io/badge/Meus%20links-0d1117?style=for-the-badge&logo=github&logoColor=39ff88" alt="Meus links"/></a>
   <a href="https://www.instagram.com/sombra0869"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=39ff88" alt="Instagram"/></a>
   <a href="https://www.youtube.com/@sombra.0869"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=39ff88" alt="YouTube"/></a>
   <a href="https://www.linkedin.com/in/rdrigosilva/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff88" alt="LinkedIn"/></a>
